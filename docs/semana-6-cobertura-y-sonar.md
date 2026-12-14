@@ -161,9 +161,11 @@ Issues de seguridad y confiabilidad en el código nuevo de `master` (consultados
 |---|---|---|
 | `EventShareService.java:33`: regex `/+$` con backtracking (java:S8786) | Real, menor | Prueba primero; reemplazar la regex por una comprobación con `endsWith("/")`, ya que el path solo puede ser `""` o `"/"` |
 | `MediaValidator.java:19`: record `Validated` con `byte[]` (java:S6218) | Real | Prueba primero; sobrescribir `equals`, `hashCode` y `toString` usando `Arrays` |
-| `application.properties:16-17`: límite de subida de 20 MB y 21 MB (java:S5693) | Necesario por diseño: los videos mp4 admiten hasta 20 MB | Marcar como "Safe" en SonarCloud, citando el límite que aplica `MediaValidator` |
-| `SecurityConfig.java:57`: CSRF desactivado (java:S4502) | Falso positivo: es la cadena `/api/**`, sin estado, con JWT y sin cookies | Marcar como "Safe" en SonarCloud y agregar un comentario en el código |
+| `application.properties:16-17`: límite de subida de 20 MB y 21 MB (java:S5693) | Necesario por diseño: los videos mp4 admiten hasta 20 MB | Marcar como "Accept" en SonarCloud, citando el límite que aplica `MediaValidator` |
+| `SecurityConfig.java:57`: CSRF desactivado (java:S4502) | Falso positivo: es la cadena `/api/**`, sin estado, con JWT y sin cookies | Marcar como "False positive" en SonarCloud y agregar un comentario en el código |
 | 9 templates sin `<title>` (Web:PageWithoutTitleCheck) | Falso positivo: el `<title>` viene de `fragments :: head(...)` | Marcar como "False positive" en SonarCloud |
+
+Nota: los issues de CSRF y de límite de subida son issues normales, no Security Hotspots (el proyecto tiene 0 hotspots); por eso se marcan como "False positive" o "Accept" y no como "Safe".
 
 Templates afectados: `admin`, `community`, `error`, `event-detail`, `event-new`, `events`, `login`, `profile`, `register`.
 
@@ -193,5 +195,6 @@ Resultado esperado: Security A y Reliability A; el quality gate de `master` pasa
 - [ ] Fase 2.4: `jacoco:check` con mínimo 0.90
 - [ ] Fase 2.5: exclusiones documentadas
 - [ ] Fase 2.6: medición final y evidencia `despues/`
-- [ ] Fase 3: issues de SonarCloud corregidos o justificados
+- [x] Fase 3 (código): regex de `EventShareService` y record de `MediaValidator` corregidos con pruebas; comentario de CSRF en `SecurityConfig`; suite completa 163/163
+- [ ] Fase 3 (SonarCloud): marcar CSRF y los 9 templates como False positive y el límite de subida como Accept (requiere permiso Administer Issues)
 - [ ] Fase 4: validación final
