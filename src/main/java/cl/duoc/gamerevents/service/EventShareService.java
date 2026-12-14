@@ -30,7 +30,8 @@ public class EventShareService {
                 || !(uri.getPath().isEmpty() || "/".equals(uri.getPath())))
             throw new IllegalArgumentException("PUBLIC_BASE_URL debe ser el origen público del sitio.");
         this.shares=shares; this.publication=publication; this.entityManager=entityManager;
-        this.baseUrl=baseUrl.replaceAll("/+$","");
+        // La validación de arriba deja como máximo una "/" final: se quita sin regex (Sonar java:S8786).
+        this.baseUrl=baseUrl.endsWith("/") ? baseUrl.substring(0,baseUrl.length()-1) : baseUrl;
     }
     public String url(long id) { return baseUrl+"/eventos/"+id; }
     public String encodedUrl(long id) { return URLEncoder.encode(url(id),StandardCharsets.UTF_8); }

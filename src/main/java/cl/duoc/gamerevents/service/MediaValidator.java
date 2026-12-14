@@ -4,6 +4,8 @@ import java.awt.image.BufferedImage;
 import java.io.*;
 import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+import java.util.Objects;
 import java.util.Set;
 import javax.imageio.ImageIO;
 import javax.imageio.ImageReader;
@@ -16,7 +18,21 @@ import org.springframework.web.server.ResponseStatusException;
 /** Valida el contenido, sin confiar en la extensión o el nombre suministrado. */
 @Component
 public class MediaValidator {
-    public record Validated(String contentType,byte[] bytes) { }
+    /**
+     * Contenido ya validado. Al guardar un byte[], equals y hashCode comparan el contenido
+     * y no la referencia (Sonar java:S6218). toString muestra solo el tamaño: un video
+     * puede pesar 20 MB y su contenido no debe terminar en los logs.
+     */
+    public record Validated(String contentType,byte[] bytes) {
+        @Override public boolean equals(Object other) {
+            return other instanceof Validated that
+                    && Objects.equals(contentType,that.contentType) && Arrays.equals(bytes,that.bytes);
+        }
+        @Override public int hashCode() { return 31*Objects.hashCode(contentType)+Arrays.hashCode(bytes); }
+        @Override public String toString() {
+            return "Validated[contentType="+contentType+", bytes="+(bytes==null ? "null" : bytes.length+" bytes")+"]";
+        }
+    }
     public Validated validate(MultipartFile file) {
         if (file==null || file.isEmpty()) throw invalid();
         String type=file.getContentType();

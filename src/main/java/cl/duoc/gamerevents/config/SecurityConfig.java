@@ -54,6 +54,8 @@ public class SecurityConfig {
                                                 .anyRequest().authenticated())
                                 .sessionManagement(session -> session
                                                 .sessionCreationPolicy(SessionCreationPolicy.STATELESS))
+                                // Sin CSRF a propósito: la API no usa cookies, solo el header Authorization
+                                // (ver ApiSecurityTests.webSessionDoesNotAuthenticateApi). La cadena web sí lo mantiene.
                                 .csrf(AbstractHttpConfigurer::disable)
                                 .formLogin(AbstractHttpConfigurer::disable)
                                 .httpBasic(AbstractHttpConfigurer::disable)
