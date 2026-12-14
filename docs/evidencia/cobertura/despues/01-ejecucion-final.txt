@@ -1,0 +1,26 @@
+2026-12-14T13:49:43.406-03:00  WARN 1036 --- [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-2 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@364fb967 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-14T13:49:43.408-03:00  WARN 1036 --- [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-2 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6dacca9f (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-14T13:49:43.409-03:00  WARN 1036 --- [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-2 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@b463afe (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+[ERROR] Surefire is going to kill self fork JVM. The exit has elapsed 30 seconds after System.exit(0).
+[INFO] Results:
+[INFO] Tests run: 163, Failures: 0, Errors: 0, Skipped: 0
+[INFO] --- jar:3.4.2:jar (default-jar) @ gamer-events ---
+[INFO] Building jar: C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\gamer-events-0.0.1-SNAPSHOT.jar
+[INFO] --- spring-boot:4.0.10:repackage (repackage) @ gamer-events ---
+[INFO] Replacing main artifact C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\gamer-events-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\gamer-events-0.0.1-SNAPSHOT.jar.original
+[INFO] --- jacoco:0.8.16:report (report) @ gamer-events ---
+[INFO] Loading execution data file C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\jacoco.exec
+[INFO] Analyzed bundle 'Gamer Events' with 61 classes
+[INFO] --- jacoco:0.8.16:report (report-frontend) @ gamer-events ---
+[INFO] Loading execution data file C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\jacoco.exec
+[INFO] Analyzed bundle 'Gamer Events - Frontend (capa web)' with 9 classes
+[INFO] --- jacoco:0.8.16:report (report-backend) @ gamer-events ---
+[INFO] Loading execution data file C:\Users\fasc8\OneDrive\Documentos\ChatGPT\DUOC-SEGURIDAD Y CALIDAD\target\jacoco.exec
+[INFO] Analyzed bundle 'Gamer Events - Backend' with 52 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:52 min
+[INFO] Finished at: 2026-12-14T13:50:19-03:00
+[INFO] ------------------------------------------------------------------------

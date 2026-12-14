@@ -1,0 +1,156 @@
+{
+  "Fecha": "2026-12-14",
+  "Inicio": "2026-12-14T13:47:24.6781826-03:00",
+  "Fin": "2026-12-14T13:50:19-03:00",
+  "Commit": "db1e4d52b94582d3edc627dde521b9a4af349855",
+  "Rama": "codex/semana8-cobertura-final",
+  "Comando": "./mvnw.cmd '-Dmaven.repo.local=.tools/m2' -U -B -ntp clean verify",
+  "Java": "17.0.20.1",
+  "SpringBoot": "4.0.10",
+  "JaCoCo": "0.8.16",
+  "Docker": "29.4.1",
+  "ExitCode": 0,
+  "Resultado": "BUILD SUCCESS",
+  "Suites": 24,
+  "Pruebas": 163,
+  "Fallos": 0,
+  "Errores": 0,
+  "Omitidas": 0,
+  "Cobertura": [
+    {
+      "Capa": "jacoco-frontend",
+      "Metrica": "INSTRUCTION",
+      "Cubiertos": 531,
+      "SinCubrir": 44,
+      "Total": 575,
+      "Porcentaje": 92.35,
+      "PorcentajeJaCoCo": 92.0
+    },
+    {
+      "Capa": "jacoco-frontend",
+      "Metrica": "BRANCH",
+      "Cubiertos": 26,
+      "SinCubrir": 12,
+      "Total": 38,
+      "Porcentaje": 68.42,
+      "PorcentajeJaCoCo": 68.0
+    },
+    {
+      "Capa": "jacoco-frontend",
+      "Metrica": "LINE",
+      "Cubiertos": 95,
+      "SinCubrir": 5,
+      "Total": 100,
+      "Porcentaje": 95.0,
+      "PorcentajeJaCoCo": 95.0
+    },
+    {
+      "Capa": "jacoco-frontend",
+      "Metrica": "METHOD",
+      "Cubiertos": 29,
+      "SinCubrir": 0,
+      "Total": 29,
+      "Porcentaje": 100.0,
+      "PorcentajeJaCoCo": 100.0
+    },
+    {
+      "Capa": "jacoco-frontend",
+      "Metrica": "CLASS",
+      "Cubiertos": 9,
+      "SinCubrir": 0,
+      "Total": 9,
+      "Porcentaje": 100.0,
+      "PorcentajeJaCoCo": 100.0
+    },
+    {
+      "Capa": "jacoco-backend",
+      "Metrica": "INSTRUCTION",
+      "Cubiertos": 3538,
+      "SinCubrir": 170,
+      "Total": 3708,
+      "Porcentaje": 95.42,
+      "PorcentajeJaCoCo": 95.0
+    },
+    {
+      "Capa": "jacoco-backend",
+      "Metrica": "BRANCH",
+      "Cubiertos": 230,
+      "SinCubrir": 96,
+      "Total": 326,
+      "Porcentaje": 70.55,
+      "PorcentajeJaCoCo": 70.0
+    },
+    {
+      "Capa": "jacoco-backend",
+      "Metrica": "LINE",
+      "Cubiertos": 588,
+      "SinCubrir": 13,
+      "Total": 601,
+      "Porcentaje": 97.84,
+      "PorcentajeJaCoCo": 97.0
+    },
+    {
+      "Capa": "jacoco-backend",
+      "Metrica": "METHOD",
+      "Cubiertos": 234,
+      "SinCubrir": 5,
+      "Total": 239,
+      "Porcentaje": 97.91,
+      "PorcentajeJaCoCo": 97.0
+    },
+    {
+      "Capa": "jacoco-backend",
+      "Metrica": "CLASS",
+      "Cubiertos": 52,
+      "SinCubrir": 0,
+      "Total": 52,
+      "Porcentaje": 100.0,
+      "PorcentajeJaCoCo": 100.0
+    },
+    {
+      "Capa": "jacoco",
+      "Metrica": "INSTRUCTION",
+      "Cubiertos": 4069,
+      "SinCubrir": 214,
+      "Total": 4283,
+      "Porcentaje": 95.0,
+      "PorcentajeJaCoCo": 95.0
+    },
+    {
+      "Capa": "jacoco",
+      "Metrica": "BRANCH",
+      "Cubiertos": 256,
+      "SinCubrir": 108,
+      "Total": 364,
+      "Porcentaje": 70.33,
+      "PorcentajeJaCoCo": 70.0
+    },
+    {
+      "Capa": "jacoco",
+      "Metrica": "LINE",
+      "Cubiertos": 683,
+      "SinCubrir": 18,
+      "Total": 701,
+      "Porcentaje": 97.43,
+      "PorcentajeJaCoCo": 97.0
+    },
+    {
+      "Capa": "jacoco",
+      "Metrica": "METHOD",
+      "Cubiertos": 263,
+      "SinCubrir": 5,
+      "Total": 268,
+      "Porcentaje": 98.13,
+      "PorcentajeJaCoCo": 98.0
+    },
+    {
+      "Capa": "jacoco",
+      "Metrica": "CLASS",
+      "Cubiertos": 61,
+      "SinCubrir": 0,
+      "Total": 61,
+      "Porcentaje": 100.0,
+      "PorcentajeJaCoCo": 100.0
+    }
+  ]
+}
